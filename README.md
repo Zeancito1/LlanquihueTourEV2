@@ -64,7 +64,7 @@ LlanquihueTour/
 | `exception` | `DatoInvalidoException` | Excepción propia que se lanza ante un dato inválido. |
 | `app` | `Main` | Clase principal: carga el archivo y muestra el menú por consola. |
 
-## Principios de POO aplicados
+## Principios de DOO
 - **Encapsulamiento:** todos los atributos son `private`, con constructores, getters y setters públicos. Los setters validan.
 - **Herencia:** `Cliente`, `GuiaTuristico`, `Operador` y `Proveedor` extienden `Persona`.
 - **Composición:** `Persona` contiene un objeto `Direccion`.
