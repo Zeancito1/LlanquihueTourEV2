@@ -1,7 +1,7 @@
 # Llanquihue Tour – Gestión de personas (Evaluación 2)
 
 ## Autor
-- **Nombre:** _(escribe aquí tu nombre completo)_
+- **Nombre:**  Dylan Jeremy Díaz Sánchez
 - **Carrera:** Analista Programador – DUOC UC
 - **Asignatura:** Desarrollo Orientado a Objetos I – Semana 5 (Organización modular y creación de una librería personalizada)
 
@@ -90,25 +90,7 @@ Las líneas que empiezan con `#` se ignoran. Al final del archivo hay **4 regist
 
 ## Cómo compilar y ejecutar
 
-### En IntelliJ IDEA
-1. Abrir IntelliJ → *File > Open* → seleccionar la carpeta `LlanquihueTour`.
-2. Verificar que `src` esté marcada como *Sources Root* (clic derecho > *Mark Directory as > Sources Root*) y que haya un JDK 17 o superior en *File > Project Structure*.
-3. Abrir `src/app/Main.java` y presionar el botón verde ▶ (*Run 'Main.main()'*).
-   El programa lee `data/personas.csv`, por lo que debe ejecutarse con la carpeta raíz del proyecto como directorio de trabajo (es el valor por defecto de IntelliJ).
-
-### Desde la terminal (requiere JDK 17 o superior)
-```bash
-# Dentro de la carpeta LlanquihueTour
-javac -encoding UTF-8 -d out $(find src -name "*.java")
-java -cp out app.Main
-```
-
-### Con el JAR de distribución
-```bash
-# Dentro de la carpeta LlanquihueTour (donde está data/)
-java -jar dist/LlanquihueTour.jar
-# o con otro archivo: java -jar dist/LlanquihueTour.jar ruta/otro.csv
-```
+En IntellIdea. 
 
 ## Menú de la aplicación
 ```
